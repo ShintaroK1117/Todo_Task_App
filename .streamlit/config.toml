@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+
+# Mattermost-like colors
+primaryColor = "#3D7EFF"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+
+font = "sans serif"
+
+[server]
+headless = true
